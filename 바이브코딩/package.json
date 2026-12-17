@@ -1,0 +1,8 @@
+{
+  "name": "special-bridge-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "스페셜 브릿지 원페이지 사이트 (정적 페이지 + Vercel 서버리스 함수)",
+  "engines": { "node": ">=20" },
+  "scripts": { "dev": "node server.js" }
+}
